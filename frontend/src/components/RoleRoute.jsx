@@ -1,0 +1,4 @@
+import React from "react";
+import { Navigate } from "react-router-dom";
+import { useSelector } from "react-redux";
+export default function RoleRoute({role,children}){const user=useSelector(s=>s.auth.user);if(!user)return <Navigate to="/login"/>;return user.role===role?children:<Navigate to="/"/>}

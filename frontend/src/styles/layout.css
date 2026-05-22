@@ -1,0 +1,558 @@
+.top-social-bar {
+  background: #ffffff;
+  height: 72px;
+  padding: 0;
+}
+
+.top-social-inner {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: 72px;
+}
+
+.social-icons {
+  display: none;
+}
+
+/* Black logo/header area */
+.black-brand-header {
+  background: #080808;
+  padding: 38px 0;
+}
+
+.black-brand-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* Old image logo disabled */
+.brand-logo img {
+  display: none;
+}
+
+/* Text logo: LCM SPORTS INDUSTRY */
+.text-logo {
+  color: #ffffff;
+  text-align: left;
+  display: inline-flex;
+  flex-direction: column;
+  line-height: 0.9;
+  letter-spacing: 1px;
+  font-weight: 900;
+  text-decoration: none;
+  position: relative;
+  padding-left: 8px;
+  text-transform: uppercase;
+}
+
+.logo-small {
+  color: #e28225;
+  font-size: 26px;
+  letter-spacing: 2px;
+}
+
+.logo-main {
+  color: #ffffff;
+  font-size: 42px;
+  letter-spacing: 2px;
+}
+
+.logo-industry {
+  color: #ffffff;
+  font-size: 30px;
+  letter-spacing: 2px;
+}
+
+.text-logo:hover .logo-main,
+.text-logo:hover .logo-industry {
+  color: #ffffff;
+}
+
+.text-logo:hover .logo-small {
+  color: #e28225;
+}
+
+/* Cart icon right side in black logo area */
+.bag-icon {
+  position: absolute;
+  right: 0;
+  color: #777777;
+  font-size: 34px;
+  text-decoration: none;
+}
+
+.bag-icon span {
+  background: #777777;
+  color: #ffffff;
+  border-radius: 50%;
+  font-size: 12px;
+  padding: 4px 8px;
+  margin-left: -10px;
+}
+
+/* Search/shop header - dark grey theme */
+.shop-header {
+  background: #2f2f2f;
+  border-bottom: 1px solid #444444;
+}
+
+.shop-header-inner {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  padding: 18px 0;
+}
+
+.mobile-logo {
+  font-size: 34px;
+  font-weight: 900;
+  color: #e28225;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.search {
+  position: relative;
+  flex: 1;
+}
+
+.search input {
+  width: 100%;
+  height: 58px;
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  padding: 0 24px;
+  font-size: 17px;
+  outline: none;
+  background: #3c3c3c;
+  color: #ffffff;
+}
+
+.search input::placeholder {
+  color: #d0d0d0;
+}
+
+.suggestions {
+  position: absolute;
+  top: 66px;
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.16);
+  overflow: hidden;
+  z-index: 100;
+}
+
+.suggestions button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  background: #ffffff;
+  border: none;
+  padding: 14px 18px;
+  cursor: pointer;
+  color: #111111;
+}
+
+.suggestions button:hover {
+  background: #fff0e3;
+}
+
+.shop-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.shop-actions a,
+.mini-btn {
+  border: 1px solid #555555;
+  background: #3c3c3c;
+  padding: 13px 20px;
+  border-radius: 999px;
+  font-size: 16px;
+  cursor: pointer;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.shop-actions a:hover,
+.mini-btn:hover {
+  border-color: #e28225;
+  color: #e28225;
+}
+
+.cart-pill {
+  background: #e28225 !important;
+  color: #ffffff !important;
+  font-weight: 900;
+  border-color: #e28225 !important;
+}
+
+/* Main white menu */
+.main-menu {
+  background: #ffffff;
+  border-bottom: 1px solid #eeeeee;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.menu-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 58px;
+  overflow: visible;
+  white-space: nowrap;
+}
+
+.menu-inner a {
+  padding: 28px 0 24px;
+  font-weight: 800;
+  color: #444444;
+  white-space: nowrap;
+  border-bottom: 3px solid transparent;
+  text-decoration: none;
+  font-size: 16px;
+  letter-spacing: 0.3px;
+}
+
+/* Correct active menu underline */
+.menu-inner a:hover,
+.menu-inner a.active-menu {
+  color: #e28225;
+  border-bottom-color: #e28225;
+}
+
+/* Footer */
+.pilano-footer {
+  background: #080808;
+  color: #777777;
+}
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.2fr 1.3fr 1.3fr 1.3fr;
+  gap: 50px;
+  padding: 70px 0;
+}
+
+.footer-logo {
+  width: 170px;
+  margin-bottom: 26px;
+}
+
+.pilano-footer h3 {
+  color: #777777;
+  font-size: 22px;
+  letter-spacing: 2px;
+  border-bottom: 1px solid #777777;
+  padding-bottom: 18px;
+  margin-bottom: 24px;
+}
+
+.pilano-footer p {
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+.pilano-footer a {
+  display: block;
+  margin: 14px 0;
+  font-size: 16px;
+  color: #777777;
+  text-decoration: none;
+}
+
+.pilano-footer a:hover,
+.pilano-footer span {
+  color: #e28225;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333333;
+  padding: 22px 0;
+}
+
+.bottom-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.bottom-inner img {
+  max-width: 260px;
+}
+
+.footer-social {
+  display: flex;
+  gap: 14px;
+}
+
+.footer-social span {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #f4f4f4;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  color: #777777;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .shop-header-inner {
+    flex-wrap: wrap;
+  }
+
+  .shop-actions {
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .menu-inner {
+    justify-content: flex-start;
+    gap: 34px;
+    overflow-x: auto;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .top-social-bar {
+    height: 30px;
+  }
+
+  .top-social-inner {
+    height: 30px;
+  }
+
+  .black-brand-header {
+    padding: 26px 0;
+  }
+
+  .logo-small {
+    font-size: 20px;
+  }
+
+  .logo-main {
+    font-size: 32px;
+  }
+
+  .logo-industry {
+    font-size: 22px;
+  }
+
+  .bag-icon {
+    font-size: 26px;
+  }
+
+  .mobile-logo {
+    font-size: 26px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+  }
+
+  .bottom-inner {
+    flex-direction: column;
+  }
+}
+  /* Logo image with LCM SPORTS INDUSTRY text */
+.logo-with-image {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo-image-box {
+  width: 80px;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.logo-text-box {
+  display: inline-flex;
+  flex-direction: column;
+  line-height: 0.9;
+}
+
+.logo-with-image .logo-small {
+  color: #e28225;
+  font-size: 26px;
+  letter-spacing: 2px;
+  font-weight: 900;
+}
+
+.logo-with-image .logo-main {
+  color: #ffffff;
+  font-size: 42px;
+  letter-spacing: 2px;
+  font-weight: 900;
+}
+
+.logo-with-image .logo-industry {
+  color: #ffffff;
+  font-size: 30px;
+  letter-spacing: 2px;
+  font-weight: 900;
+}
+
+@media (max-width: 700px) {
+  .logo-with-image {
+    gap: 10px;
+  }
+
+  .logo-image-box {
+    width: 55px;
+    height: 78px;
+  }
+
+  .logo-with-image .logo-small {
+    font-size: 18px;
+  }
+
+  .logo-with-image .logo-main {
+    font-size: 30px;
+  }
+
+  .logo-with-image .logo-industry {
+    font-size: 20px;
+  }
+}
+/* Clean footer after removing About/Catalogues/Categories */
+.footer-clean {
+  grid-template-columns: 1.2fr 1.3fr 1.1fr;
+}
+
+.footer-contact p,
+.footer-services a {
+  color: #777777;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.footer-contact strong {
+  color: #999999;
+  font-weight: 900;
+}
+
+.footer-about p {
+  max-width: 330px;
+}
+
+@media (max-width: 900px) {
+  .footer-clean {
+    grid-template-columns: 1fr;
+  }
+}
+.header-icon-btn {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #555555;
+  background: #3c3c3c;
+  color: #ffffff;
+  padding: 13px 18px;
+  border-radius: 999px;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.header-icon-btn span {
+  font-weight: 800;
+}
+
+.header-icon-btn:hover {
+  border-color: #e28225;
+  color: #e28225;
+}
+
+.order-icon-btn {
+  font-family: inherit;
+}
+
+@media (max-width: 900px) {
+  .header-icon-btn {
+    padding: 11px 15px;
+    font-size: 14px;
+  }
+}
+.header-icon-btn {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid #555555;
+  background: #3c3c3c;
+  color: #ffffff;
+  padding: 13px 18px;
+  border-radius: 999px;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  font-family: inherit;
+}
+
+.header-icon-btn span {
+  font-weight: 800;
+}
+
+.header-icon-btn:hover {
+  border-color: #e28225;
+  color: #e28225;
+}
+
+.login-register-btn {
+  background: #e28225 !important;
+  border-color: #e28225 !important;
+  color: #ffffff !important;
+}
+
+.login-register-btn:hover {
+  background: #111111 !important;
+  border-color: #111111 !important;
+}
+
+.logout-header-btn {
+  background: #111111;
+}
+
+.order-icon-btn {
+  font-family: inherit;
+}
+
+@media (max-width: 1100px) {
+  .shop-actions {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 700px) {
+  .header-icon-btn {
+    padding: 11px 14px;
+    font-size: 14px;
+  }
+}
